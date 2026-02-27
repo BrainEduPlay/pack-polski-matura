@@ -1,0 +1,45 @@
+{
+  "id": "polski-matura",
+  "title": "J. Polski, 2026",
+  "ownerEmail": "nauczyciel@example.com",
+  "categories": [
+    "starożytność",
+    "średniowiecze",
+    "renesans",
+    "barok",
+    "oświecenie",
+    "romantyzm",
+    "pozytywizm",
+    "młoda polska",
+    "dwudziestolecie międzywojenne",
+    "II wojna światowa",
+    "współczesność",
+    "technika maturalna"
+  ],
+  "content": [
+    {
+      "id": "treny",
+      "title": "Treny - Kochanowski",
+      "category": "renesans",
+      "repo": "BrainEduPlay/pack-treny"
+    },
+    {
+      "id": "dziady",
+      "title": "Dziady - Mickiewicz",
+      "category": "romantyzm",
+      "repo": "BrainEduPlay/pack-dziady"
+    },
+    {
+      "id": "matura-czytanie",
+      "title": "Czytanie ze zrozumieniem — matura",
+      "category": "technika maturalna",
+      "repo": "BrainEduPlay/pack-matura-czytanie"
+    },
+    {
+      "id": "matura-wypracowanie",
+      "title": "Wypracowanie maturalne",
+      "category": "technika maturalna",
+      "repo": "BrainEduPlay/pack-matura-wypracowanie"
+    }
+  ]
+}
